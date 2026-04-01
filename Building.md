@@ -1,5 +1,3 @@
-# Building Lumoria
-
 ## Dependencies
 
 Arch:
