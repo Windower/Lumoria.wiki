@@ -15,7 +15,7 @@ In Flatpak / Sandbox:
 Outside of Sandbox:
 * `~/.cache/lumoria`
 * `~/.config/lumoria`
-* `~/.local/share/lumoria``
+* `~/.local/share/lumoria`
 * `~/Games/Lumoria` - This is where game data will default to install
 
 ## My file paths look weird while running the Flatpak
