@@ -11,6 +11,14 @@ flatpak remote-add --if-not-exists --user lumoria https://lumoria.windower.net/r
 flatpak install --user -y lumoria net.windower.Lumoria
 ```
 
+After that, **Lumoria** should show up like most apps under `Games`. 
+
+### Manually run
+
+```sh
+flatpak run net.windower.Lumoria`
+```
+
 ### Verifying releases
 
 Flatpak releases are signed with GPG. The public key is bundled in the `.flatpakrepo` file.
