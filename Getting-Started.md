@@ -13,10 +13,10 @@ flatpak install --user -y lumoria net.windower.Lumoria
 
 After that, **Lumoria** should show up like most apps under `Games`. 
 
-### Manually run
+#### Run from the Command Line
 
 ```sh
-flatpak run net.windower.Lumoria`
+flatpak run net.windower.Lumoria
 ```
 
 ### Verifying releases
