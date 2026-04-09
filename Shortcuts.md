@@ -1,5 +1,7 @@
 For those with an XDG Desktop Portal that [supports DynamicLaunchers](https://wiki.archlinux.org/title/XDG_Desktop_Portal#List_of_backends_and_interfaces), Lumoria is able to add shortcuts to specific launch entries of a prefix.
 
+> _**Note:**_ For those without DynamicLauncher support in their XDG Desktop Portal, you might have success installing and configuring `xdg-desktop-portal-gtk` or similar package. This mostly impacts desktop environemnts such as Hyprland, COSMIC, and Sway.
+
 This process might look slightly different depending on which desktop environment you are using. Screenshots below are from KDE Plasma running on SteamOS.
 
 1. Click on `Manage Prefix`.
@@ -26,5 +28,3 @@ This process might look slightly different depending on which desktop environmen
          width="30%" />
   </a>
 </p>
-
-> _**Note:**_ For those without DynamicLauncher support in their XDG Desktop Portal, you might have success installing and configuring `xdg-desktop-portal-gtk` or similar package. This mostly impacts desktop environemnts such as Hyprland, COSMIC, and Sway.
