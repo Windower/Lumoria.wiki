@@ -7,7 +7,7 @@ This process might look slightly different depending on which desktop environmen
 1. Click on `Manage Prefix`.
 2. Go to the `Shortcuts` tab.
 3. Click `Add` on your desired prefix to create a shortcut for.
-4. Click 'Accept' in dialog that pops up. 
+4. Click `Accept` in dialog that pops up. 
 5. Shortcut will install to your `Application Launcher` or `Desktop` depending on your environments specific implementation. 
    - In KDE you can right click on an `Application Launcher` item and click `+ Add To Desktop` if you would like to have the shortcut on your desktop as well. 
 
