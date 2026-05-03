@@ -1,35 +1,49 @@
-Because supporting packages for individual Linux distributions requires a considerable amount of effort, we have focused our time on delivering a stable Flatpak experience. In the future we may look at expanding builds to other platforms.
+Because supporting packages for individual Linux distributions requires a considerable amount of effort, we have focused our time on delivering a stable Flatpak experience. In the future, we may look at expanding builds to other platforms.
 
-## Installing using Flatpak
+## Installing from Flathub
 
-While the eventual goal is to get on Flathub, we want to work out the rough edges before submission. The testing repository can be installed using the below commands.
+Lumoria is available on [Flathub](https://flathub.org/en/setup) and should be readily available on most distributions. See the [Flathub setup page](https://flathub.org/en/setup) for instructions specific to your distribution.
 
-***Important***: You need to have [Flathub](https://flathub.org/en/setup) installed on your device first.
+[![Get it on Flathub](https://flathub.org/api/badge?locale=en)](https://flathub.org/apps/net.windower.Lumoria)
 
-```sh
-flatpak remote-add --if-not-exists --user lumoria https://lumoria.windower.net/repo/lumoria.flatpakrepo
-flatpak install --user -y lumoria net.windower.Lumoria
-```
-
-After that, **Lumoria** should show up like most apps under `Games`. 
-
-### Updating Lumoria
-
-```sh
-flatpak update --user -y net.windower.Lumoria
-```
+After installation, Lumoria should appear under **Games**.
 
 ### Manually running from the command line
 
 ```sh
 flatpak run net.windower.Lumoria
 ```
+## Updating Lumoria
 
-### Verifying releases
+Flatpak updates are handled a little differently depending on your Linux distribution and desktop environment. On most systems, Lumoria should update through your normal software center or update tool, such as GNOME Software, KDE Discover, or your distribution's update manager.
 
-Flatpak releases are signed with GPG. The public key is bundled in the `.flatpakrepo` file.
+If Lumoria does not appear to update automatically, or if you prefer to update it manually, you can run:
 
-Fingerprint: `75DC 1210 5CCA A971 94A6 7D07 9FE9 2A31 9A93 0950`
+```sh
+flatpak update net.windower.Lumoria
+```
+
+### Migrating from the test version
+
+If you were testing the pre-Flathub release version, first of all: thank you!
+
+You will need to uninstall the test version and remove the test repository first:
+
+```sh
+flatpak remove --user -y net.windower.Lumoria
+flatpak remote-delete --user lumoria
+```
+
+Your existing Lumoria data and preferences should be kept.
+
+However, it is highly recommended that you go to **Manage Prefix** > **Packages** and reinstall `corefonts` and `gdiplus`.
+
+If you are using **Windower 4**, installing `allfonts` is **not** recommended.
+
+After that, install Lumoria from Flathub using the instructions above:
+
+[Installing from Flathub](#installing-from-flathub)
+
 
 ## Community Maintained Releases
 
