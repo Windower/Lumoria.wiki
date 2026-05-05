@@ -36,14 +36,15 @@ flatpak remote-delete --user lumoria
 
 Your existing Lumoria data and preferences should be kept.
 
-However, it is highly recommended that you go to **Manage Prefix** > **Packages** and reinstall `corefonts` and `gdiplus`.
-
-If you are using **Windower 4**, installing `allfonts` is **not** recommended.
-
 After that, install Lumoria from Flathub using the instructions above:
 
 [Installing from Flathub](#installing-from-flathub)
 
+There are numerous critical bug fixes (gdiplus issue) and a slew of new features from community requests, so you might find it better to reinstall when migrating to the official release. As always, you can cheat when reinstalling by copying your old prefix data. Just make sure you launch PlayOnline at least once and do it's update. If you don't the game will not launch when you copy your data over.
+
+Otherwise, if you do not want to reinstall, it is highly recommended that you go to **Manage Prefix** > **Packages** and reinstall `corefonts` and `gdiplus`.
+
+If you are using **Windower 4**, installing `allfonts` is **not** recommended.
 
 ## Community Maintained Releases
 
