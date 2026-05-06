@@ -6,6 +6,14 @@ Lumoria itself has some basic controller support built in for navigating the app
 - X-Box: `B` / PlayStation: `O` to go back
 - `Start` will run your prefix set as Quick Launch
 
+## PlayOnline Viewer
+
+1. Run the **PlayOnline Config** entry from your prefix in **Lumoria**.
+2. Make sure to tick **Enable Gamepad**.
+3. Click the **Gamepad Configuration** button to the right of it.
+4. Configure your gamepad as desired.
+**_Note:_**: - X-Box: `B` / PlayStation: `O` is the default for confirming things in **PlayOnline Viewer**.
+
 ## Final Fantasy XI
 By default, gamepad support is not enabled in Final Fantasy XI.
 
@@ -13,10 +21,3 @@ By default, gamepad support is not enabled in Final Fantasy XI.
 2. Make sure to tick **Enable Gamepad** at the top.
 
 **_Note:_** SteamOS users will likely want to use the **XInput** predefined setup.
-
-## PlayOnline
-
-1. Run the **PlayOnline Config** entry from your prefix in **Lumoria**.
-2. Make sure to tick **Enable Gamepad**.
-3. Click the **Gamepad Configuration** button to the right of it.
-4. Configure your gamepad as desired.
