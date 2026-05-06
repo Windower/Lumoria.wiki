@@ -5,6 +5,7 @@
 1. Switch to **Desktop Mode**.
 2. Open **Discovery** and search for **Lumoria**. Install.
 3. Create a new prefix in **Lumoria**.
+   - **Important:** For now it is recommended to install to the default sandboxed directories. Steam Deck hardware has a hard time managing the XDG Desktop Files Portal for a lot of little files, which XI has a lot of. Investigating solutions still.
 4. Configure [gamepad support](https://github.com/Windower/Lumoria/wiki/Gamepad-Configuration).
 5. Run **PlayOnline Viewer** and **perform the version update**.
    - **Important:** It is generally recommended that you update **PlayOnline**, **Final Fantasy XI**, and can make it to the **character selection screen** before launching the game with **Windower**. Sometimes **PlayOnline** does silly things, even on Windows!
