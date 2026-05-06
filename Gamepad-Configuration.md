@@ -6,6 +6,10 @@ Lumoria itself has some basic controller support built in for navigating the app
 - X-Box: `B` / PlayStation: `O` to go back
 - `Start` will run your prefix set as Quick Launch
 
+## SteamOS Users
+
+In **Desktop Mode**, the controller input in both **PlayOnline** and **Final Fantasy XI** might be a bit weird until you switch the controller mode. To do so, hold down the ☰ (start) button. You should hear a chirp / see a notification in the bottom right when you switch.
+
 ## PlayOnline Viewer
 
 1. Run the **PlayOnline Config** entry from your prefix in **Lumoria**.
