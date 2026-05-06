@@ -7,7 +7,7 @@
 3. Create a new prefix in **Lumoria**.
 4. Configure [gamepad support](https://github.com/Windower/Lumoria/wiki/Gamepad-Configuration).
 5. Run **PlayOnline Viewer** and **perform the version update**.
-   - **Important:** It is generally recommended that you update **PlayOnline**, **Final Fantasy XI**, and make it to the **character select screen** before launching the game with **Windower**. Sometimes **PlayOnline** does silly things, even on Windows!
+   - **Important:** It is generally recommended that you update **PlayOnline**, **Final Fantasy XI**, and can make it to the **character selection screen** before launching the game with **Windower**. Sometimes **PlayOnline** does silly things, even on Windows!
 6. Launch and configure **Windower** with the addons and plugins you would like. Close.
 7. Follow the guide on [Shortcuts](https://github.com/Windower/Lumoria/wiki/Shortcuts) to add either **Windower** or the **Windower Default Profile**. The **Default** profile will skip past **Windower** and launch directly into **PlayOnline Viewer**.
     - **Important:** While you can run **Lumoria** from **Gaming Mode** to configure prefixes, **it is not recommended** to launch the game from the **Lumoria** user interface while in **Gaming Mode**. Steam does some really weird things that cause double input. Skipping **Lumoria's** user interface at launch time resolves this issue.
