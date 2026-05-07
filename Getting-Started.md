@@ -58,6 +58,14 @@ yay:
 yay -S lumoria
 ```
 
+#### Fedora / COPR ([@rysas](https://github.com/rysas)):
+For more information about enabling COPR, visit their [documentation](https://docs.copr.fedorainfracloud.org/how_to_enable_repo.html#how-to-enable-repo).
+
+```sh
+dnf -y copr enable rysas/lumoria
+dnf -y install lumoria
+```
+
 ## Building from source
 
 See [Building](https://github.com/Windower/Lumoria/wiki/Building) for instructions.
