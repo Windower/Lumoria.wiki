@@ -59,6 +59,8 @@ yay -S lumoria
 ```
 
 #### Fedora / COPR ([@rysas](https://github.com/rysas)):
+[![Copr build status](https://copr.fedorainfracloud.org/coprs/rysas/lumoria/package/lumoria/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/rysas/lumoria/package/lumoria/)
+
 For more information about enabling COPR, visit their [documentation](https://docs.copr.fedorainfracloud.org/how_to_enable_repo.html#how-to-enable-repo).
 
 ```sh
