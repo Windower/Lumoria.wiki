@@ -64,9 +64,18 @@ yay -S lumoria
 For more information about enabling COPR, visit their [documentation](https://docs.copr.fedorainfracloud.org/how_to_enable_repo.html#how-to-enable-repo).
 
 ```sh
-dnf -y copr enable rysas/lumoria
-dnf -y install lumoria
+sudo dnf copr enable rysas/lumoria
+sudo dnf install lumoria
 ```
+
+#### Ubuntu / Mint PPA ([@rysas](https://github.com/rysas)):
+
+```sh
+sudo add-apt-repository ppa:rysas/lumoria
+sudo apt update
+sudo apt install lumoria
+```
+
 
 ## Building from source
 
