@@ -1,4 +1,9 @@
-Because supporting packages for individual Linux distributions requires a considerable amount of effort, we have focused our time on delivering a stable Flatpak experience. In the future, we may look at expanding builds to other platforms.
+> [!IMPORTANT]
+> Flatpak is the primary supported distribution method for Lumoria.
+>
+> Lumoria is also available through the AUR, Fedora COPR, and an Ubuntu PPA for users who prefer native distribution packages. These packages are built and published alongside Lumoria releases, but they may occasionally lag behind the Flatpak release or receive less platform-specific troubleshooting.
+>
+> —ry
 
 ## Installing from Flathub
 
@@ -7,6 +12,9 @@ Lumoria is available on [Flathub](https://flathub.org/en/setup) and should be re
 [![Get it on Flathub](https://flathub.org/api/badge?locale=en)](https://flathub.org/apps/net.windower.Lumoria)
 
 After installation, Lumoria should appear under **Games**.
+
+> [!IMPORTANT]
+> **SteamOS users:** Before launching Lumoria on Steam Deck, see the [SteamOS setup guide](https://github.com/Windower/Lumoria/wiki/SteamOS) for additional setup steps.
 
 ### Manually running from the command line
 
@@ -46,7 +54,7 @@ Otherwise, if you do not want to reinstall, it is highly recommended that you go
 
 If you are using **Windower 4**, installing `allfonts` is **not** recommended.
 
-## Community Maintained Releases
+## Alternative Distribution Packages
 
 #### Arch Linux / AUR ([@rysas](https://github.com/rysas)):
 paru:
@@ -75,7 +83,6 @@ sudo add-apt-repository ppa:rysas/lumoria
 sudo apt update
 sudo apt install lumoria
 ```
-
 
 ## Building from source
 
