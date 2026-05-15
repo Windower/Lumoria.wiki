@@ -32,16 +32,21 @@ sudo pacman -S --needed \
 
 ## Development
 
-Host build:
+### Flatpak:
+
+**Only build:**
+```sh
+make flatpak.dev.build
+```
+
+**Build and run:**
+```
+make flatpak.dev.run
+```
+
+### Host:
 
 ```sh
 make host
 make host-run
-```
-
-Flatpak build:
-
-```sh
-make flatpak.dev.build
-make flatpak.dev.run
 ```
