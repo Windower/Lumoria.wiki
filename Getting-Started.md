@@ -13,7 +13,7 @@ Lumoria is available on [Flathub](https://flathub.org/en/setup) and should be re
 
 After installation, Lumoria should appear under **Games**.
 
-> [!IMPORTANT]
+> [!NOTE]
 > **SteamOS users:** Before launching Lumoria on Steam Deck, see the [SteamOS setup guide](https://github.com/Windower/Lumoria/wiki/SteamOS) for additional setup steps.
 
 ### Manually running from the command line
