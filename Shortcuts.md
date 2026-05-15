@@ -1,6 +1,7 @@
 For those with an XDG Desktop Portal that [supports DynamicLaunchers](https://wiki.archlinux.org/title/XDG_Desktop_Portal#List_of_backends_and_interfaces), Lumoria is able to add shortcuts to specific launch entries of a prefix.
 
-> _**Note:**_ For those without DynamicLauncher support in their XDG Desktop Portal, you might have success installing and configuring `xdg-desktop-portal-gtk` or similar package. This mostly impacts desktop environemnts such as Hyprland, COSMIC, and Sway.
+> [!NOTE]
+> For those without DynamicLauncher support in their XDG Desktop Portal, you might have success installing and configuring `xdg-desktop-portal-gtk` or similar package. This mostly impacts desktop environemnts such as Hyprland, COSMIC, and Sway.
 
 This process might look slightly different depending on which desktop environment you are using. Screenshots below are from KDE Plasma running on SteamOS.
 
@@ -8,24 +9,44 @@ This process might look slightly different depending on which desktop environmen
 2. Go to the `Shortcuts` tab.
 3. Click `Add` on your desired prefix to create a shortcut for.
 4. Click `Accept` in dialog that pops up. 
-    - **KDE:** If the `Accept` button is not there, click on the dialog and hit enter. KDE is silly sometimes.
+    - **Note:** If the `Accept` button is not there, click on the dialog and hit enter. KDE is silly sometimes.
 5. Shortcut will install to your `Application Launcher` or `Desktop` depending on your environments specific implementation. 
    - In KDE you can right click on an `Application Launcher` item and click `+ Add To Desktop` if you would like to have the shortcut on your desktop as well. 
 
-<p align="center">
-  <a href="https://github.com/user-attachments/assets/c6c6f69c-887d-4573-94a2-4433817b6236">
-    <img src="https://github.com/user-attachments/assets/c6c6f69c-887d-4573-94a2-4433817b6236"
-         alt="Add Shortcut"
-         width="30%" />
-  </a>
-  <a href="https://github.com/user-attachments/assets/8d71e2c7-223e-4049-a2d2-a497fe79e6a9">
-    <img src="https://github.com/user-attachments/assets/8d71e2c7-223e-4049-a2d2-a497fe79e6a9"
-         alt="XDG Desktop Dynamic Launcher Permission Dialog"
-         width="30%" />
-  </a>
-  <a href="https://github.com/user-attachments/assets/b8401276-2f9b-4921-8f3e-bb1fb1269032">
-    <img src="https://github.com/user-attachments/assets/b8401276-2f9b-4921-8f3e-bb1fb1269032"
-         alt="Sample KDE Application Menu"
-         width="30%" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/c6c6f69c-887d-4573-94a2-4433817b6236">
+        <img
+          src="https://github.com/user-attachments/assets/c6c6f69c-887d-4573-94a2-4433817b6236"
+          alt="Add Shortcut"
+          width="280"
+        />
+      </a>
+      <br />
+      <sub><strong>Add Shortcut</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/8d71e2c7-223e-4049-a2d2-a497fe79e6a9">
+        <img
+          src="https://github.com/user-attachments/assets/8d71e2c7-223e-4049-a2d2-a497fe79e6a9"
+          alt="XDG Desktop Dynamic Launcher Permission Dialog"
+          width="280"
+        />
+      </a>
+      <br />
+      <sub><strong>XDG Desktop Dynamic Launcher Permission Dialog</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/user-attachments/assets/b8401276-2f9b-4921-8f3e-bb1fb1269032">
+        <img
+          src="https://github.com/user-attachments/assets/b8401276-2f9b-4921-8f3e-bb1fb1269032"
+          alt="Sample KDE Application Menu"
+          width="280"
+        />
+      </a>
+      <br />
+      <sub><strong>Sample KDE Application Menu</strong></sub>
+    </td>
+  </tr>
+</table>
