@@ -59,7 +59,3 @@
 
 14. At this time, you can also go to **Shortcut** and rename it from the very long systematically generated name.
 15. If you use [Decky](https://decky.xyz/) and the [SteamGridDB](https://www.steamgriddb.com/) plugin, you can modify the artwork to match **Final Fantasy XI**.
-
-
-todo:
-- instructions on pinning wine versions for gaming mode.
