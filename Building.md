@@ -10,7 +10,24 @@ flatpak install --user -y flathub org.flatpak.Builder org.gnome.Sdk//50 org.gnom
 Arch:
 
 ```sh
-sudo pacman -S vala meson gtk4 libadwaita glib2 json-glib libsoup3 libgee libarchive libmspack libmanette vte4
+sudo pacman -S --needed \
+  base-devel \
+  vala \
+  meson \
+  gtk4 \
+  glib2 \
+  libadwaita \
+  json-glib \
+  libxml2 \
+  libsoup3 \
+  libgee \
+  libarchive \
+  libmspack \
+  vte4 \
+  libmanette \
+  libportal \
+  libportal-gtk4 \
+  libgit2-glib
 ```
 
 ## Development
