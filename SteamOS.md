@@ -10,7 +10,7 @@
 5. Run **PlayOnline Viewer** and **perform the version update**.
    - **Important:** It is generally recommended that you update **PlayOnline**, **Final Fantasy XI**, and can make it to the **character selection screen** before launching the game with **Windower**. Sometimes **PlayOnline** does silly things, even on Windows!
 6. Launch and configure **Windower** with the addons and plugins you would like. Close.
-7. Follow the guide on [Shortcuts](https://github.com/Windower/Lumoria/wiki/Shortcuts) to add either **Windower** or the **Windower Default Profile**. The **Default** profile will skip past **Windower** and launch directly into **PlayOnline Viewer**.
+7. Follow the guide on [Shortcuts](https://github.com/Windower/Lumoria/wiki/Shortcuts#Steam) to add either **Windower** or the **Windower Default Profile**. The **Default** profile will skip past **Windower** and launch directly into **PlayOnline Viewer**.
     - **Important:** While you can run **Lumoria** from **Gaming Mode** to configure prefixes, **it is not recommended** to launch the game from the **Lumoria** user interface while in **Gaming Mode**. Steam does some really weird things that cause double input. Skipping **Lumoria's** user interface at launch time resolves this issue.
 8. Open **Steam**.
 9. Click **Add a Game** in the bottom left of the window, then **Add a Non-Steam Game...**.
