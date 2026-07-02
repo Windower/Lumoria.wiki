@@ -1,5 +1,3 @@
-> This guide is a WIP. <3 - ry
-
 **Lumoria** and **Final Fantasy XI** generally work great on **SteamOS**! However, there are a few tweaks that you will need to make if you would like to run the game in **Gaming Mode**.
 
 1. Switch to **Desktop Mode**.
