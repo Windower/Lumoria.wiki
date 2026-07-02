@@ -10,26 +10,8 @@
 5. Run **PlayOnline Viewer** and **perform the version update**.
    - **Important:** It is generally recommended that you update **PlayOnline**, **Final Fantasy XI**, and can make it to the **character selection screen** before launching the game with **Windower**. Sometimes **PlayOnline** does silly things, even on Windows!
 6. Launch and configure **Windower** with the addons and plugins you would like. Close.
-7. Follow the guide on [Shortcuts](https://github.com/Windower/Lumoria/wiki/Shortcuts#Steam) to add either **Windower** or the **Windower Default Profile**. The **Default** profile will skip past **Windower** and launch directly into **PlayOnline Viewer**.
+7. Follow the Steam guide on [Shortcuts](https://github.com/Windower/Lumoria/wiki/Shortcuts#Steam) to add either **Windower** or the **Windower Default Profile**. The **Default** profile will skip past **Windower** and launch directly into **PlayOnline Viewer**.
     - **Important:** While you can run **Lumoria** from **Gaming Mode** to configure prefixes, **it is not recommended** to launch the game from the **Lumoria** user interface while in **Gaming Mode**. Steam does some really weird things that cause double input. Skipping **Lumoria's** user interface at launch time resolves this issue.
-8. Open **Steam**.
-9. Click **Add a Game** in the bottom left of the window, then **Add a Non-Steam Game...**.
-10. Scroll the list until you find entries related to **Lumoria** and choose the ones you would like to use.
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img
-        src="https://github.com/user-attachments/assets/fa120e1a-e354-4d71-8b02-5914930fd1f1"
-        alt="Add Non-Steam Game"
-        width="420"
-      />
-      <br />
-      <sub><strong>Add Non-Steam Game</strong></sub>
-    </td>
-  </tr>
-</table>
-
 11. Switch back to **Gaming Mode** and navigate to **Library** > **Non-Steam Games**. The **shortcuts** should be listed here.
 12. For each of the **shortcuts** you added, go into its **details screen**, select the **cog** on the right, then go to **Properties** in the dialog that appears.
 13. Go to **Controller** and **Disable Steam Input**.
