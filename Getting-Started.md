@@ -57,13 +57,20 @@ If you are using **Windower 4**, installing `allfonts` is **not** recommended.
 ## Alternative Distribution Packages
 
 #### Arch Linux / AUR ([@rysas](https://github.com/rysas)):
+
 paru:
 ```sh
 paru -S lumoria
 ```
+```sh
+paru -S lumoria-bin
+```
 yay:
 ```sh
 yay -S lumoria
+```
+```sh
+yay -S lumoria-bin
 ```
 
 #### Fedora / COPR ([@rysas](https://github.com/rysas)):
